@@ -2694,9 +2694,9 @@ rpds-py==0.30.0 \
     # via
     #   jsonschema
     #   referencing
-rq==2.12.0 \
-    --hash=sha256:78116d0c860f6285817b52d7d6d0b16a726372073ce8ea1d229732ce74ef9378 \
-    --hash=sha256:97e349a00e9f2a18962102b3dca156cb5ce315d3ef38145e24ba9cabd16a9361
+rq==3.0.1 \
+    --hash=sha256:2a030c133ccbe71908d04f1df10e97ac2a3d482d5e0f382a0c12deb30e5ba3ec \
+    --hash=sha256:e56109f4354ab4ae035d20fe1c2c5769c60bf39873f426de509e82c01f64ef44
     # via -r requirements.in
 s3transfer==0.19.0 \
     --hash=sha256:777cc2415536f1debadb5c2ef7779275d0fc0fe0e042411cdd6caebeb2685262 \
