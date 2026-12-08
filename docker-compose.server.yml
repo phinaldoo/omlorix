@@ -107,7 +107,7 @@ services:
 
   redis:
     labels: *omlorix-labels
-    image: redis:8.4.7-alpine3.22@sha256:0514fa59e3d84e2f3be66731c5401fc2a85b8ea71b49c0116c850f6a558076f4
+    image: redis:8.4.9-alpine3.22@sha256:c64b96d6536e15e0ab770ad32fd52e8022ba87cd2c3bcc97c031e50a75176ad3
     profiles: ["bundled-redis"]
     environment:
       REDIS_PASSWORD: ${REDIS_PASSWORD:-}
