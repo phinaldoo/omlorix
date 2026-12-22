@@ -617,6 +617,7 @@ cryptography==50.0.1 \
     #   -r requirements.in
     #   azure-storage-blob
     #   c2pa-python
+    #   elevenlabs
     #   google-auth
     #   pyjwt
     #   pyopenssl
@@ -643,9 +644,9 @@ docstring-parser==0.18.0 \
     --hash=sha256:292510982205c12b1248696f44959db3cdd1740237a968ea1e2e7a900eeb2015 \
     --hash=sha256:b3fcbed555c47d8479be0796ef7e19c2670d428d72e96da63f3a40122860374b
     # via anthropic
-elevenlabs==2.70.0 \
-    --hash=sha256:27b933cd6651a6ca0b668ed0408f7256ed30b431c7d83b7b47ac81e93aa2e688 \
-    --hash=sha256:d83aedddea61a7c8f025697c1276c47b6e0ff85917bc8f6927da47bce12483cf
+elevenlabs==2.85.0 \
+    --hash=sha256:210726b5c8065fb83d09df820fe6c4361e14db5bfad08c15ff998f8b311f045e \
+    --hash=sha256:738035ba4f59a48fd2eba598ebb0cf2d6affd580d3163f7635e12212e2702b40
     # via -r requirements.in
 email-validator==2.3.0 \
     --hash=sha256:80f13f623413e6b197ae73bb10bf4eb0908faf509ad8362c5edeb0be7fd450b4 \
