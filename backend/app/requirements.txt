@@ -1858,9 +1858,9 @@ opentelemetry-instrumentation-sqlalchemy==0.63b1 \
     --hash=sha256:621f9eb800ea24a98b4eda968373e3909bfede0ff47f77b96f8b8a18bc2a2a1a \
     --hash=sha256:d417414f6517963e9c1ee91ec971b94938b46904499114d035a43937bd62b6a1
     # via -r requirements.in
-opentelemetry-propagator-b3==1.45.0 \
-    --hash=sha256:3c0fcffff85bf0fdd5c72a0d3255872d098dc9c36d6d31f3bb2b27179a376f96 \
-    --hash=sha256:6bfb9ce952ebfde0122b832664f0251b19de22bf31be55f7b442999fe7bab505
+opentelemetry-propagator-b3==1.46.2 \
+    --hash=sha256:0be0ece6bd949971b66b390552036eb26c04c967a29236f84c0e1e14cdc9be48 \
+    --hash=sha256:e27aef9e87a24613fd8dab04915c34fbf823d99a8697ed5ad1cf3c1375979aa4
     # via -r requirements.in
 opentelemetry-proto==1.42.1 \
     --hash=sha256:c6a51e6b4f05ae63565f3a113217f3d2bfaec68f78c02d7a6c85f9010d1cfca6 \
